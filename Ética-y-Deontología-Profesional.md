@@ -1,13 +1,6 @@
-## 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
-Se cometió un delito informático, ya que se cometió la falta de proteger la integridad de los datos, motivo por el cual puede ser penalizado.
+1) Creemos que no se ha cometido ningún delito ya que la Ley 25.326, artículo 5 e inciso 2b, nos indica que no será necesario consentimiento si se trata de nombres, DNI, identificación tributaria o previsional, ocupación, fecha de nacimiento o domicilio. Es decir, un delito como tal no se cometió. 
 
-## 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
-La ley 25.326 Protección de datos personales, la cual tiene por objeto la protección integral de los datos personales.
-Ley 26.388, la cual introduce los Delitos informáticos en el código penal, en relación al acceso del banco de datos, sanciona, entre otras cosas, proporcionar o revelar información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a guardar por ley. 
+3) Como primera medida podemos ingresar a esta página: https://www.argentina.gob.ar/aaip/datospersonales/derechos#rectificacionactualizacionosupresion
+Dónde procedemos a descargar el "Modelo de solicitud de rectificación, actualización o supresión" y hacérselo llegar a la entidad, empresa, institución o persona correspondiente. Tendrán un plazo de 5 días para dar una respuesta, de no hacerlo podemos denunciarlo ante la Dirección Nacional de Protección de Datos Personales de la Agencia de Acceso a la Información Pública o realizar una presentación judicial.
 
-## 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
-Pueden ser denunciados porque la Constitución, en el artículo 43 (tercer párrafo), y la Ley 25.326 reconocen y garantizan tus derechos como titular de datos personales. Se puede realizar el trámite a distancia, ingresando a: https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales.
-
-## 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
-El dueño, al ser titular de la base de datos, es responsable de proteger la integridad de los mismos. Por otra parte, el programador hizo públicos los datos personales que se encuentran amparados por la ley de protección de los datos personales. Por lo tanto, ambos tienen la responsabilidad.
-
+4) A nuestro criterio los responsables son el programador y el dueño ya que si bien la Ley 25.326 artículo 5 e inciso 2b nos dice que no necesitan consentimiento para la publicación de dichos datos. Pero en la misma ley artículo 6 nos indica que tanto el dueño de la veterinaria como el programador tenían la obligación, como empresa que hará uso de dichos datos, de informar a los titulares de dichos datos de forma expresa y clara.
